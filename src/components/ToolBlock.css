@@ -1,0 +1,108 @@
+.tool-block {
+  margin: 0;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  background-color: #f8f9fa;
+  overflow: hidden;
+  width: 100%;
+  flex: 1;
+  transition: all 0.2s ease;
+}
+
+.tool-block.selected {
+  border-color: #10a37f;
+  box-shadow: 0 0 0 2px rgba(16, 163, 127, 0.2);
+  background-color: #f0f9f7;
+}
+
+.tool-header {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  cursor: pointer;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e5e5;
+  transition: background-color 0.2s ease;
+  border-radius: 12px 12px 0 0;
+}
+
+.tool-header:hover {
+  background-color: #f8f9fa;
+}
+
+.tool-icon {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-right: 0.75rem;
+}
+
+.tool-arrow {
+  font-size: 0.7rem;
+  color: #666;
+  transition: transform 0.2s ease;
+  font-weight: bold;
+}
+
+.tool-wrench {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.tool-name {
+  flex: 1;
+  font-weight: 500;
+  color: #333;
+  font-family: monospace;
+  font-size: 0.9rem;
+}
+
+.tool-status {
+  background-color: #6c757d;
+  color: white;
+  padding: 0.2rem 0.6rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.tool-details {
+  padding: 1rem;
+  background-color: #ffffff;
+  border-top: 1px solid #e5e5e5;
+}
+
+.tool-section {
+  margin-bottom: 1rem;
+}
+
+.tool-section:last-child {
+  margin-bottom: 0;
+}
+
+.tool-section h4 {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.9rem;
+  color: #333;
+  font-weight: 600;
+}
+
+.tool-section p {
+  margin: 0;
+  color: #666;
+  line-height: 1.5;
+}
+
+.tool-section pre {
+  background-color: #f5f5f5;
+  padding: 0.75rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  color: #333;
+  overflow-x: auto;
+  margin: 0;
+  border: 1px solid #e5e5e5;
+}
+

@@ -1,0 +1,42 @@
+.App {
+  height: 100vh;
+  display: flex;
+  background-color: #ffffff;
+}
+
+.app-main {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+  width: calc(100% - 280px);
+}
+
+.app-main.sidebar-collapsed {
+  width: calc(100% - 60px);
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  font-size: 1.1rem;
+  color: #666;
+}
+
+.no-data {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  text-align: center;
+  color: #666;
+}
+
+.no-data p {
+  font-size: 1.1rem;
+  max-width: 500px;
+  line-height: 1.6;
+}
