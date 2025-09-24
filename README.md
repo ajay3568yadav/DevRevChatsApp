@@ -48,18 +48,23 @@ The application expects JSON files with the following structure:
 ```
 
 ## Installation & Setup
+1. **Clone Repo**:
+   ```bash
+   git clone https://github.com/ajay3568yadav/DevRevChatsApp.git
+   cd DevRevChatsApp
+   ```
 
-1. **Install Dependencies**:
+2. **Install Dependencies**:
    ```bash
    npm install
    ```
 
-2. **Start Development Server**:
+3. **Start Development Server**:
    ```bash
    npm start
    ```
 
-3. **Open Browser**:
+4. **Open Browser**:
    Navigate to `http://localhost:3000`
 
 ## Usage
